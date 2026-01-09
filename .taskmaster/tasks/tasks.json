@@ -1,0 +1,1056 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Setup Project Structure (MVVM Architecture)",
+      "description": "Buat struktur folder MVVM: lib/models, lib/views, lib/providers, lib/services",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [],
+      "subtasks": [
+        {
+          "id": "1.1",
+          "title": "Buat folder lib/models untuk struktur data",
+          "status": "pending"
+        },
+        {
+          "id": "1.2",
+          "title": "Buat folder lib/views untuk UI screens",
+          "status": "pending"
+        },
+        {
+          "id": "1.3",
+          "title": "Buat folder lib/providers untuk state management Riverpod",
+          "status": "pending"
+        },
+        {
+          "id": "1.4",
+          "title": "Buat folder lib/services untuk komunikasi API",
+          "status": "pending"
+        },
+        {
+          "id": "1.5",
+          "title": "Buat folder lib/utils untuk helper functions",
+          "status": "pending"
+        },
+        {
+          "id": "1.6",
+          "title": "Buat folder lib/constants untuk app constants & theme",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Setup Dependencies (pubspec.yaml)",
+      "description": "Tambahkan semua package yang dibutuhkan",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [],
+      "subtasks": [
+        {
+          "id": "2.1",
+          "title": "Tambah flutter_riverpod untuk state management",
+          "status": "pending"
+        },
+        {
+          "id": "2.2",
+          "title": "Tambah supabase_flutter untuk backend & auth",
+          "status": "pending"
+        },
+        {
+          "id": "2.3",
+          "title": "Tambah google_generative_ai untuk Gemini AI",
+          "status": "pending"
+        },
+        {
+          "id": "2.4",
+          "title": "Tambah http atau dio untuk API calls",
+          "status": "pending"
+        },
+        {
+          "id": "2.5",
+          "title": "Tambah fl_chart untuk ring chart & progress bars",
+          "status": "pending"
+        },
+        {
+          "id": "2.6",
+          "title": "Tambah shimmer untuk loading animation",
+          "status": "pending"
+        },
+        {
+          "id": "2.7",
+          "title": "Tambah go_router untuk navigation",
+          "status": "pending"
+        },
+        {
+          "id": "2.8",
+          "title": "Tambah shared_preferences untuk local storage",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Setup App Theme & Constants",
+      "description": "Definisikan warna tema (Hijau Mint & Oranye) dan konstanta aplikasi",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [1],
+      "subtasks": [
+        {
+          "id": "3.1",
+          "title": "Buat app_colors.dart dengan primary (Hijau Mint) dan accent (Oranye)",
+          "status": "pending"
+        },
+        {
+          "id": "3.2",
+          "title": "Buat app_theme.dart dengan ThemeData lengkap",
+          "status": "pending"
+        },
+        {
+          "id": "3.3",
+          "title": "Buat app_strings.dart untuk text constants",
+          "status": "pending"
+        },
+        {
+          "id": "3.4",
+          "title": "Buat app_dimensions.dart untuk spacing & sizing",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Setup Supabase Configuration",
+      "description": "Konfigurasi Supabase untuk Auth dan Database",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [2],
+      "subtasks": [
+        {
+          "id": "4.1",
+          "title": "Buat project di Supabase Dashboard",
+          "status": "pending"
+        },
+        {
+          "id": "4.2",
+          "title": "Buat tabel users_profile di Supabase (id, name, gender, age, weight, height, activity_level, goal)",
+          "status": "pending"
+        },
+        {
+          "id": "4.3",
+          "title": "Buat tabel food_logs di Supabase (id, user_id, food_name, calories, protein, carbs, fat, meal_type, date)",
+          "status": "pending"
+        },
+        {
+          "id": "4.4",
+          "title": "Buat tabel water_logs di Supabase (id, user_id, glasses, date)",
+          "status": "pending"
+        },
+        {
+          "id": "4.5",
+          "title": "Setup Row Level Security (RLS) policies",
+          "status": "pending"
+        },
+        {
+          "id": "4.6",
+          "title": "Buat supabase_config.dart dengan URL dan anon key",
+          "status": "pending"
+        },
+        {
+          "id": "4.7",
+          "title": "Initialize Supabase di main.dart",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Buat Models (Data Classes)",
+      "description": "Buat semua model data yang dibutuhkan aplikasi",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [1],
+      "subtasks": [
+        {
+          "id": "5.1",
+          "title": "Buat user_model.dart (id, email, name, gender, age, weight, height, activityLevel, goal)",
+          "status": "pending"
+        },
+        {
+          "id": "5.2",
+          "title": "Buat food_model.dart (id, name, calories, protein, carbs, fat, servingSize, imageUrl)",
+          "status": "pending"
+        },
+        {
+          "id": "5.3",
+          "title": "Buat food_log_model.dart (id, userId, food, mealType, quantity, dateTime)",
+          "status": "pending"
+        },
+        {
+          "id": "5.4",
+          "title": "Buat water_log_model.dart (id, userId, glasses, date)",
+          "status": "pending"
+        },
+        {
+          "id": "5.5",
+          "title": "Buat nutrition_stats_model.dart (totalCalories, totalProtein, totalCarbs, totalFat, targetCalories)",
+          "status": "pending"
+        },
+        {
+          "id": "5.6",
+          "title": "Buat bmi_model.dart (value, category, color)",
+          "status": "pending"
+        },
+        {
+          "id": "5.7",
+          "title": "Buat meal_type_enum.dart (breakfast, lunch, dinner, snack)",
+          "status": "pending"
+        },
+        {
+          "id": "5.8",
+          "title": "Buat goal_enum.dart (loseWeight, maintain, gainWeight)",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Buat Services Layer",
+      "description": "Implementasi semua service untuk komunikasi dengan API eksternal",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [4, 5],
+      "subtasks": [
+        {
+          "id": "6.1",
+          "title": "Buat auth_service.dart (signUp, signIn, signOut, getCurrentUser)",
+          "status": "pending"
+        },
+        {
+          "id": "6.2",
+          "title": "Buat user_service.dart (createProfile, updateProfile, getProfile)",
+          "status": "pending"
+        },
+        {
+          "id": "6.3",
+          "title": "Buat food_log_service.dart (addFoodLog, getFoodLogs, deleteFoodLog)",
+          "status": "pending"
+        },
+        {
+          "id": "6.4",
+          "title": "Buat water_log_service.dart (addWater, getWaterLogs, updateWater)",
+          "status": "pending"
+        },
+        {
+          "id": "6.5",
+          "title": "Buat nutrition_api_service.dart untuk Spoonacular/Nutritionix API",
+          "status": "pending"
+        },
+        {
+          "id": "6.6",
+          "title": "Buat gemini_ai_service.dart untuk AI food estimation",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Buat Utils & Helpers",
+      "description": "Buat utility functions untuk kalkulasi dan formatting",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [1],
+      "subtasks": [
+        {
+          "id": "7.1",
+          "title": "Buat bmr_calculator.dart (Mifflin-St Jeor formula)",
+          "status": "pending"
+        },
+        {
+          "id": "7.2",
+          "title": "Buat tdee_calculator.dart (BMR x activity multiplier)",
+          "status": "pending"
+        },
+        {
+          "id": "7.3",
+          "title": "Buat bmi_calculator.dart (weight / height^2)",
+          "status": "pending"
+        },
+        {
+          "id": "7.4",
+          "title": "Buat calorie_target_calculator.dart (TDEE +/- 500 based on goal)",
+          "status": "pending"
+        },
+        {
+          "id": "7.5",
+          "title": "Buat date_formatter.dart untuk format tanggal",
+          "status": "pending"
+        },
+        {
+          "id": "7.6",
+          "title": "Buat validators.dart untuk form validation",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Buat Providers (Riverpod State Management)",
+      "description": "Implementasi semua provider untuk state management",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [6, 7],
+      "subtasks": [
+        {
+          "id": "8.1",
+          "title": "Buat auth_provider.dart (authState, currentUser)",
+          "status": "pending"
+        },
+        {
+          "id": "8.2",
+          "title": "Buat user_profile_provider.dart (userProfile, updateProfile)",
+          "status": "pending"
+        },
+        {
+          "id": "8.3",
+          "title": "Buat food_log_provider.dart (todayFoodLogs, addFood, removeFood)",
+          "status": "pending"
+        },
+        {
+          "id": "8.4",
+          "title": "Buat water_log_provider.dart (todayWaterIntake, addGlass)",
+          "status": "pending"
+        },
+        {
+          "id": "8.5",
+          "title": "Buat nutrition_stats_provider.dart (dailyStats, weeklyStats)",
+          "status": "pending"
+        },
+        {
+          "id": "8.6",
+          "title": "Buat food_search_provider.dart (searchResults, isLoading)",
+          "status": "pending"
+        },
+        {
+          "id": "8.7",
+          "title": "Buat ai_estimation_provider.dart (estimationResult, isProcessing)",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Setup App Navigation (Router)",
+      "description": "Konfigurasi routing dengan go_router",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [2, 8],
+      "subtasks": [
+        {
+          "id": "9.1",
+          "title": "Buat app_router.dart dengan semua routes",
+          "status": "pending"
+        },
+        {
+          "id": "9.2",
+          "title": "Setup redirect logic untuk auth state",
+          "status": "pending"
+        },
+        {
+          "id": "9.3",
+          "title": "Definisikan route: /login, /register, /onboarding, /home, /detail/:id, /add-food, /profile",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Buat Login Screen",
+      "description": "Implementasi halaman login dengan Supabase Auth",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [3, 8, 9],
+      "subtasks": [
+        {
+          "id": "10.1",
+          "title": "Buat login_screen.dart dengan form email & password",
+          "status": "pending"
+        },
+        {
+          "id": "10.2",
+          "title": "Implementasi validasi form",
+          "status": "pending"
+        },
+        {
+          "id": "10.3",
+          "title": "Connect ke auth_provider untuk login",
+          "status": "pending"
+        },
+        {
+          "id": "10.4",
+          "title": "Tambah link ke register screen",
+          "status": "pending"
+        },
+        {
+          "id": "10.5",
+          "title": "Handle error states dan loading",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Buat Register Screen",
+      "description": "Implementasi halaman registrasi dengan Supabase Auth",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [3, 8, 9],
+      "subtasks": [
+        {
+          "id": "11.1",
+          "title": "Buat register_screen.dart dengan form email & password",
+          "status": "pending"
+        },
+        {
+          "id": "11.2",
+          "title": "Implementasi password confirmation",
+          "status": "pending"
+        },
+        {
+          "id": "11.3",
+          "title": "Connect ke auth_provider untuk register",
+          "status": "pending"
+        },
+        {
+          "id": "11.4",
+          "title": "Redirect ke onboarding setelah register sukses",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Buat Onboarding Flow",
+      "description": "Implementasi multi-step onboarding untuk input data user",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [7, 8, 9],
+      "subtasks": [
+        {
+          "id": "12.1",
+          "title": "Buat onboarding_screen.dart dengan PageView",
+          "status": "pending"
+        },
+        {
+          "id": "12.2",
+          "title": "Step 1: Input Nama",
+          "status": "pending"
+        },
+        {
+          "id": "12.3",
+          "title": "Step 2: Input Jenis Kelamin (Male/Female selector)",
+          "status": "pending"
+        },
+        {
+          "id": "12.4",
+          "title": "Step 3: Input Usia (number picker)",
+          "status": "pending"
+        },
+        {
+          "id": "12.5",
+          "title": "Step 4: Input Berat Badan dalam kg",
+          "status": "pending"
+        },
+        {
+          "id": "12.6",
+          "title": "Step 5: Input Tinggi Badan dalam cm",
+          "status": "pending"
+        },
+        {
+          "id": "12.7",
+          "title": "Step 6: Pilih Activity Level (sedentary, light, moderate, active, very active)",
+          "status": "pending"
+        },
+        {
+          "id": "12.8",
+          "title": "Step 7: Pilih Goal (Lose Weight, Maintain, Gain Weight)",
+          "status": "pending"
+        },
+        {
+          "id": "12.9",
+          "title": "Hitung BMR, TDEE, dan Target Kalori otomatis",
+          "status": "pending"
+        },
+        {
+          "id": "12.10",
+          "title": "Simpan user profile ke Supabase",
+          "status": "pending"
+        },
+        {
+          "id": "12.11",
+          "title": "Tampilkan hasil kalkulasi (summary screen)",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Buat Dashboard Screen (Stream Archetype)",
+      "description": "Implementasi halaman utama dengan visualisasi nutrisi",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [8, 9],
+      "subtasks": [
+        {
+          "id": "13.1",
+          "title": "Buat dashboard_screen.dart dengan layout utama",
+          "status": "pending"
+        },
+        {
+          "id": "13.2",
+          "title": "Implementasi header dengan greeting dan tanggal",
+          "status": "pending"
+        },
+        {
+          "id": "13.3",
+          "title": "Buat Ring Chart widget untuk kalori (Target - Terpakai = Sisa)",
+          "status": "pending"
+        },
+        {
+          "id": "13.4",
+          "title": "Tambah animasi Tween untuk Ring Chart saat load",
+          "status": "pending"
+        },
+        {
+          "id": "13.5",
+          "title": "Buat Nutrient Progress Bars (Protein, Karbo, Lemak)",
+          "status": "pending"
+        },
+        {
+          "id": "13.6",
+          "title": "Buat Water Tracker widget dengan tombol (+)",
+          "status": "pending"
+        },
+        {
+          "id": "13.7",
+          "title": "Tambah haptic feedback saat tap water button",
+          "status": "pending"
+        },
+        {
+          "id": "13.8",
+          "title": "Buat Meal List grouped by meal type (Sarapan, Makan Siang, Makan Malam, Snack)",
+          "status": "pending"
+        },
+        {
+          "id": "13.9",
+          "title": "Implementasi swipe to delete untuk food items",
+          "status": "pending"
+        },
+        {
+          "id": "13.10",
+          "title": "Tambah FAB untuk add food",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Buat Food Detail Screen (Detail Archetype)",
+      "description": "Implementasi halaman detail makanan dengan Hero animation",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [5, 8, 9],
+      "subtasks": [
+        {
+          "id": "14.1",
+          "title": "Buat food_detail_screen.dart",
+          "status": "pending"
+        },
+        {
+          "id": "14.2",
+          "title": "Implementasi Hero animation untuk gambar makanan",
+          "status": "pending"
+        },
+        {
+          "id": "14.3",
+          "title": "Tampilkan nama makanan dan detail nutrisi lengkap",
+          "status": "pending"
+        },
+        {
+          "id": "14.4",
+          "title": "Buat serving size selector (slider atau number input)",
+          "status": "pending"
+        },
+        {
+          "id": "14.5",
+          "title": "Update nilai nutrisi berdasarkan serving size",
+          "status": "pending"
+        },
+        {
+          "id": "14.6",
+          "title": "Tambah button untuk add to log",
+          "status": "pending"
+        },
+        {
+          "id": "14.7",
+          "title": "Pilih meal type sebelum add (dropdown)",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Buat Add Food Screen (Creation Archetype)",
+      "description": "Implementasi halaman untuk menambah makanan via AI atau manual",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [6, 8, 9],
+      "subtasks": [
+        {
+          "id": "15.1",
+          "title": "Buat add_food_screen.dart dengan tab (AI / Search / Manual)",
+          "status": "pending"
+        },
+        {
+          "id": "15.2",
+          "title": "Tab AI: Buat text input untuk deskripsi makanan bebas",
+          "status": "pending"
+        },
+        {
+          "id": "15.3",
+          "title": "Tab AI: Implementasi send ke Gemini AI service",
+          "status": "pending"
+        },
+        {
+          "id": "15.4",
+          "title": "Tab AI: Parse JSON response dari Gemini",
+          "status": "pending"
+        },
+        {
+          "id": "15.5",
+          "title": "Tab AI: Tampilkan hasil estimasi kalori dan makro",
+          "status": "pending"
+        },
+        {
+          "id": "15.6",
+          "title": "Tab Search: Buat search bar untuk cari makanan",
+          "status": "pending"
+        },
+        {
+          "id": "15.7",
+          "title": "Tab Search: Implementasi debounce untuk API search",
+          "status": "pending"
+        },
+        {
+          "id": "15.8",
+          "title": "Tab Search: Tampilkan hasil pencarian dalam list",
+          "status": "pending"
+        },
+        {
+          "id": "15.9",
+          "title": "Tab Search: Tambah shimmer loading saat fetch data",
+          "status": "pending"
+        },
+        {
+          "id": "15.10",
+          "title": "Tab Manual: Buat form input manual (nama, kalori, protein, karbo, lemak)",
+          "status": "pending"
+        },
+        {
+          "id": "15.11",
+          "title": "Tab Manual: Validasi input form",
+          "status": "pending"
+        },
+        {
+          "id": "15.12",
+          "title": "Simpan food log ke Supabase",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Buat Profile Screen",
+      "description": "Implementasi halaman profil dan statistik user",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [7, 8, 9],
+      "subtasks": [
+        {
+          "id": "16.1",
+          "title": "Buat profile_screen.dart dengan layout profil",
+          "status": "pending"
+        },
+        {
+          "id": "16.2",
+          "title": "Tampilkan data user (nama, email, avatar)",
+          "status": "pending"
+        },
+        {
+          "id": "16.3",
+          "title": "Buat BMI Card dengan nilai dan indikator warna",
+          "status": "pending"
+        },
+        {
+          "id": "16.4",
+          "title": "Implementasi warna BMI: Underweight (Biru), Normal (Hijau), Overweight (Kuning), Obese (Merah)",
+          "status": "pending"
+        },
+        {
+          "id": "16.5",
+          "title": "Buat form update Berat Badan",
+          "status": "pending"
+        },
+        {
+          "id": "16.6",
+          "title": "Buat form update Tinggi Badan",
+          "status": "pending"
+        },
+        {
+          "id": "16.7",
+          "title": "Recalculate BMI, BMR, TDEE saat update",
+          "status": "pending"
+        },
+        {
+          "id": "16.8",
+          "title": "Tampilkan target kalori harian",
+          "status": "pending"
+        },
+        {
+          "id": "16.9",
+          "title": "Tambah tombol logout",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Implementasi Gemini AI Prompt Engineering",
+      "description": "Design prompt optimal untuk estimasi makanan",
+      "status": "completed",
+      "priority": "high",
+      "dependencies": [6],
+      "subtasks": [
+        {
+          "id": "17.1",
+          "title": "Design system prompt untuk food estimation",
+          "status": "pending"
+        },
+        {
+          "id": "17.2",
+          "title": "Define JSON output schema (foods array dengan name, calories, protein, carbs, fat)",
+          "status": "pending"
+        },
+        {
+          "id": "17.3",
+          "title": "Handle multi-food input (misal: 'bakso 1 mangkok dan es teh')",
+          "status": "pending"
+        },
+        {
+          "id": "17.4",
+          "title": "Handle Indonesian food names",
+          "status": "pending"
+        },
+        {
+          "id": "17.5",
+          "title": "Implement error handling untuk invalid responses",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Implementasi Nutrition API Integration",
+      "description": "Integrasi dengan Spoonacular atau Nutritionix API",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [6],
+      "subtasks": [
+        {
+          "id": "18.1",
+          "title": "Setup API key dan endpoint configuration",
+          "status": "pending"
+        },
+        {
+          "id": "18.2",
+          "title": "Implementasi food search endpoint",
+          "status": "pending"
+        },
+        {
+          "id": "18.3",
+          "title": "Implementasi food detail endpoint",
+          "status": "pending"
+        },
+        {
+          "id": "18.4",
+          "title": "Parse API response ke Food model",
+          "status": "pending"
+        },
+        {
+          "id": "18.5",
+          "title": "Handle API rate limiting",
+          "status": "pending"
+        },
+        {
+          "id": "18.6",
+          "title": "Implement caching untuk recent searches",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Implementasi Micro-interactions & Animations",
+      "description": "Tambahkan animasi sesuai spesifikasi UI",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [13, 14, 15],
+      "subtasks": [
+        {
+          "id": "19.1",
+          "title": "Implementasi Tween Animation untuk Ring Chart fill",
+          "status": "pending"
+        },
+        {
+          "id": "19.2",
+          "title": "Tambah pop animation saat add water/food",
+          "status": "pending"
+        },
+        {
+          "id": "19.3",
+          "title": "Implementasi haptic feedback (HapticFeedback.lightImpact)",
+          "status": "pending"
+        },
+        {
+          "id": "19.4",
+          "title": "Buat shimmer_widget.dart untuk loading states",
+          "status": "pending"
+        },
+        {
+          "id": "19.5",
+          "title": "Implementasi page transitions dengan curves",
+          "status": "pending"
+        },
+        {
+          "id": "19.6",
+          "title": "Animasi progress bars saat update nilai",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Buat Reusable Widgets",
+      "description": "Buat komponen UI yang reusable",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [3],
+      "subtasks": [
+        {
+          "id": "20.1",
+          "title": "Buat custom_button.dart",
+          "status": "pending"
+        },
+        {
+          "id": "20.2",
+          "title": "Buat custom_text_field.dart",
+          "status": "pending"
+        },
+        {
+          "id": "20.3",
+          "title": "Buat food_list_item.dart",
+          "status": "pending"
+        },
+        {
+          "id": "20.4",
+          "title": "Buat nutrient_bar.dart untuk progress bars",
+          "status": "pending"
+        },
+        {
+          "id": "20.5",
+          "title": "Buat meal_section.dart untuk grouped meals",
+          "status": "pending"
+        },
+        {
+          "id": "20.6",
+          "title": "Buat loading_overlay.dart",
+          "status": "pending"
+        },
+        {
+          "id": "20.7",
+          "title": "Buat error_dialog.dart",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Implementasi Bottom Navigation",
+      "description": "Buat bottom navigation bar untuk main screens",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [9, 13, 16],
+      "subtasks": [
+        {
+          "id": "21.1",
+          "title": "Buat main_scaffold.dart dengan BottomNavigationBar",
+          "status": "pending"
+        },
+        {
+          "id": "21.2",
+          "title": "Tab 1: Dashboard (Home icon)",
+          "status": "pending"
+        },
+        {
+          "id": "21.3",
+          "title": "Tab 2: Add Food (Plus icon - center FAB style)",
+          "status": "pending"
+        },
+        {
+          "id": "21.4",
+          "title": "Tab 3: Profile (Person icon)",
+          "status": "pending"
+        },
+        {
+          "id": "21.5",
+          "title": "Handle tab navigation state",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Testing & Bug Fixing",
+      "description": "Unit test dan integration test",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [10, 11, 12, 13, 14, 15, 16],
+      "subtasks": [
+        {
+          "id": "22.1",
+          "title": "Unit test untuk BMR calculator",
+          "status": "pending"
+        },
+        {
+          "id": "22.2",
+          "title": "Unit test untuk TDEE calculator",
+          "status": "pending"
+        },
+        {
+          "id": "22.3",
+          "title": "Unit test untuk BMI calculator",
+          "status": "pending"
+        },
+        {
+          "id": "22.4",
+          "title": "Unit test untuk models (fromJson, toJson)",
+          "status": "pending"
+        },
+        {
+          "id": "22.5",
+          "title": "Widget test untuk login screen",
+          "status": "pending"
+        },
+        {
+          "id": "22.6",
+          "title": "Widget test untuk dashboard",
+          "status": "pending"
+        },
+        {
+          "id": "22.7",
+          "title": "Integration test untuk onboarding flow",
+          "status": "pending"
+        },
+        {
+          "id": "22.8",
+          "title": "Integration test untuk add food flow",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Error Handling & Edge Cases",
+      "description": "Handle semua error dan edge cases",
+      "status": "completed",
+      "priority": "medium",
+      "dependencies": [6, 8],
+      "subtasks": [
+        {
+          "id": "23.1",
+          "title": "Handle no internet connection",
+          "status": "pending"
+        },
+        {
+          "id": "23.2",
+          "title": "Handle Supabase auth errors",
+          "status": "pending"
+        },
+        {
+          "id": "23.3",
+          "title": "Handle Gemini AI API errors",
+          "status": "pending"
+        },
+        {
+          "id": "23.4",
+          "title": "Handle Nutrition API errors",
+          "status": "pending"
+        },
+        {
+          "id": "23.5",
+          "title": "Handle empty states (no food logs, no search results)",
+          "status": "pending"
+        },
+        {
+          "id": "23.6",
+          "title": "Implement retry mechanism untuk API calls",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Final Polish & Optimization",
+      "description": "Optimisasi performa dan final touches",
+      "status": "pending",
+      "priority": "low",
+      "dependencies": [19, 22, 23],
+      "subtasks": [
+        {
+          "id": "24.1",
+          "title": "Optimize image loading dengan cached_network_image",
+          "status": "completed"
+        },
+        {
+          "id": "24.2",
+          "title": "Implement lazy loading untuk meal list",
+          "status": "completed"
+        },
+        {
+          "id": "24.3",
+          "title": "Review dan optimize provider rebuilds",
+          "status": "pending"
+        },
+        {
+          "id": "24.4",
+          "title": "Add app icon dan splash screen",
+          "status": "completed"
+        },
+        {
+          "id": "24.5",
+          "title": "Final UI review dan adjustments",
+          "status": "pending"
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectName": "PlateMate",
+    "totalTasks": 24,
+    "totalSubtasks": 142,
+    "createdAt": "2025-12-20",
+    "basedOn": "PRD FINAL: PlateMate - AI-Powered Nutrition Tracker"
+  }
+}

@@ -1,0 +1,803 @@
+{
+  "@@locale": "en",
+  "appName": "PlateMate",
+  "appTagline": "Eat Smarter, Live Better with AI",
+  "appDescription": "Your AI-powered nutrition companion for healthier eating",
+  "mealBreakfast": "Breakfast",
+  "mealLunch": "Lunch",
+  "mealDinner": "Dinner",
+  "mealSnack": "Snack",
+  "goalLoseWeight": "Lose Weight",
+  "goalMaintainWeight": "Maintain Weight",
+  "goalGainWeight": "Gain Weight",
+  "btnContinue": "Continue",
+  "btnNext": "Next",
+  "btnBack": "Back",
+  "btnSave": "Save",
+  "btnCancel": "Cancel",
+  "btnDelete": "Delete",
+  "btnEdit": "Edit",
+  "btnConfirm": "Confirm",
+  "btnSubmit": "Submit",
+  "btnRetry": "Try Again",
+  "btnDone": "Done",
+  "btnSkip": "Skip",
+  "btnOk": "OK",
+  "btnYes": "Yes",
+  "btnNo": "No",
+  "btnClose": "Close",
+  "btnLogout": "Sign out",
+  "btnLogin": "Log in",
+  "btnSignUp": "Sign up",
+  "labelName": "Name",
+  "labelEmail": "Email",
+  "labelPassword": "Password",
+  "labelConfirmPassword": "Confirm Password",
+  "labelAge": "Age",
+  "labelGender": "Gender",
+  "labelHeight": "Height",
+  "labelWeight": "Weight",
+  "labelGoal": "Goal",
+  "labelCalories": "Calories",
+  "labelProtein": "Protein",
+  "labelCarbs": "Carbs",
+  "labelFat": "Fat",
+  "labelFiber": "Fiber",
+  "genderMale": "Male",
+  "genderFemale": "Female",
+  "bmiUnderweight": "Underweight",
+  "bmiNormal": "Normal",
+  "bmiOverweight": "Overweight",
+  "bmiObese": "Obese",
+  "errorGeneral": "Something went wrong. Please try again.",
+  "errorNetwork": "Network connection issue. Check your internet.",
+  "errorServer": "Server error. Try again later.",
+  "errorAuth": "Authentication failed. Please sign in again.",
+  "errorInvalidInput": "Invalid input. Please check your data.",
+  "errorEmailInvalid": "Invalid email format.",
+  "errorPasswordShort": "Password must be at least 6 characters.",
+  "errorPasswordMismatch": "Passwords do not match.",
+  "errorFieldRequired": "This field is required.",
+  "errorImagePick": "Failed to pick image.",
+  "errorCameraPermission": "Camera permission required.",
+  "errorGalleryPermission": "Gallery permission required.",
+  "successSaved": "Saved successfully.",
+  "successUpdated": "Updated successfully.",
+  "successDeleted": "Deleted successfully.",
+  "successLogin": "Login successful.",
+  "successSignUp": "Registration successful.",
+  "successLogout": "Signed out successfully.",
+  "loadingPleaseWait": "Please wait...",
+  "loadingData": "Loading data...",
+  "loadingImage": "Loading image...",
+  "loadingAnalyzing": "Analyzing food...",
+  "loadingProcessing": "Processing...",
+  "emptyNoData": "No data.",
+  "emptyNoMeals": "No meals yet.",
+  "emptyNoHistory": "No history yet.",
+  "emptyNoNotifications": "No notifications.",
+  "dialogConfirmation": "Confirmation",
+  "dialogError": "Error",
+  "dialogSuccess": "Success",
+  "dialogWarning": "Warning",
+  "dialogInfo": "Info",
+  "unitKg": "kg",
+  "unitCm": "cm",
+  "unitCal": "kcal",
+  "unitGram": "g",
+  "unitMl": "ml",
+  "unitYears": "years",
+  "navHome": "Home",
+  "navScan": "Scan",
+  "navHistory": "Report",
+  "navPremium": "Premium",
+  "navProfile": "Profile",
+  "navSettings": "Settings",
+  "profilePersonalInfo": "Personal Info",
+  "profileHealthData": "Health Data",
+  "profileGoals": "Health Goals",
+  "profilePrivacy": "Privacy",
+  "profileAbout": "About",
+  "settingsLanguage": "Language",
+  "settingsNotifications": "Notifications",
+  "settingsTheme": "Theme",
+  "settingsPrivacy": "Privacy",
+  "settingsTerms": "Terms & Conditions",
+  "settingsHelp": "Help",
+  "onboardingWelcome": "Welcome to PlateMate",
+  "onboardingTitle1": "Scan Your Food",
+  "onboardingDesc1": "Take a photo of your food and get instant nutrition info",
+  "onboardingTitle2": "Track Daily Calories",
+  "onboardingDesc2": "Monitor your daily calorie and nutrition intake",
+  "onboardingTitle3": "Reach Your Health Goals",
+  "onboardingDesc3": "Get personalized recommendations to reach your goals",
+  "scanTitle": "Scan Food",
+  "scanInstruction": "Take a photo or pick from gallery",
+  "scanTakePhoto": "Take Photo",
+  "scanFromGallery": "Choose from Gallery",
+  "scanAnalyzing": "Analyzing your food...",
+  "scanResult": "Analysis Result",
+  "confirmDelete": "Are you sure you want to delete?",
+  "confirmLogout": "Are you sure you want to sign out?",
+  "confirmCancel": "Are you sure you want to cancel?",
+  "loginNoAccount": "Don't have an account?",
+  "registerHaveAccount": "Already have an account?",
+  "emailHint": "name@email.com",
+  "passwordHint": "Enter your password",
+  "confirmPasswordHint": "Confirm password",
+  "registerTitle": "Create Account",
+  "registerSubtitle": "Start your healthy journey",
+  "errorConfirmPasswordRequired": "Confirm password cannot be empty.",
+  "onboardingStartNow": "Get Started",
+  "onboardingStepLabel": "Step {current} of {total}",
+  "@onboardingStepLabel": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingNameTitle": "What's your name?",
+  "onboardingNameHint": "Enter your full name",
+  "onboardingGenderTitle": "Your gender?",
+  "onboardingAgeTitle": "How old are you?",
+  "onboardingAgeHint": "Enter age",
+  "onboardingAgeNote": "Age must be between {min}-{max} years",
+  "@onboardingAgeNote": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingWeightTitle": "What's your weight?",
+  "onboardingWeightHint": "Enter weight",
+  "onboardingWeightNote": "Weight must be between {min}-{max} kg",
+  "@onboardingWeightNote": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingHeightTitle": "What's your height?",
+  "onboardingHeightHint": "Enter height",
+  "onboardingHeightNote": "Height must be between {min}-{max} cm",
+  "@onboardingHeightNote": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingActivityTitle": "How active are you?",
+  "onboardingGoalTitle": "What's your goal?",
+  "onboardingSummaryTitle": "Calculation Result",
+  "onboardingSummaryProfileTitle": "Profile",
+  "onboardingSummaryName": "Name: {name}",
+  "@onboardingSummaryName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "onboardingSummaryGender": "Gender: {gender}",
+  "@onboardingSummaryGender": {
+    "placeholders": {
+      "gender": {}
+    }
+  },
+  "onboardingSummaryAge": "Age: {age} years",
+  "@onboardingSummaryAge": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingSummaryWeight": "Weight: {weight} kg",
+  "@onboardingSummaryWeight": {
+    "placeholders": {
+      "weight": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryHeight": "Height: {height} cm",
+  "@onboardingSummaryHeight": {
+    "placeholders": {
+      "height": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryBmiTitle": "Body Mass Index (BMI)",
+  "onboardingSummaryBmiValue": "BMI: {value}",
+  "@onboardingSummaryBmiValue": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryBmiCategory": "Category: {category}",
+  "@onboardingSummaryBmiCategory": {
+    "placeholders": {
+      "category": {}
+    }
+  },
+  "onboardingSummaryMetabolismTitle": "Metabolism",
+  "onboardingSummaryBmr": "BMR: {value} kcal/day",
+  "@onboardingSummaryBmr": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryTdee": "TDEE: {value} kcal/day",
+  "@onboardingSummaryTdee": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryGoalTitle": "Daily Target",
+  "onboardingSummaryGoal": "Goal: {goal}",
+  "@onboardingSummaryGoal": {
+    "placeholders": {
+      "goal": {}
+    }
+  },
+  "onboardingSummaryCalories": "Calorie Target: {value} kcal/day",
+  "@onboardingSummaryCalories": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryPlaceholder": "Complete the previous steps to see the results.",
+  "onboardingErrorUserNotFound": "User not found. Please sign in again.",
+  "onboardingErrorIncompleteData": "Incomplete data. Please finish all steps.",
+  "onboardingErrorSaveProfileFailed": "Failed to save profile. Please try again.",
+  "activitySedentaryLabel": "Sedentary",
+  "activityLightLabel": "Lightly Active",
+  "activityModerateLabel": "Moderately Active",
+  "activityActiveLabel": "Active",
+  "activityVeryActiveLabel": "Very Active",
+  "activitySedentaryDesc": "Little or no exercise",
+  "activityLightDesc": "Exercise 1-2 times per week",
+  "activityModerateDesc": "Exercise 3-5 times per week",
+  "activityActiveDesc": "Exercise 6-7 times per week",
+  "activityVeryActiveDesc": "Intense exercise daily",
+  "goalLoseDesc": "500 calorie deficit per day",
+  "goalMaintainDesc": "Maintain daily calories",
+  "goalGainDesc": "500 calorie surplus per day",
+  "addFoodTitle": "Add Food",
+  "addFoodTabAi": "AI",
+  "addFoodTabSearch": "Search",
+  "addFoodTabManual": "Manual",
+  "addFoodTabPhoto": "Photo",
+  "addFoodAiInfo": "Describe your food and AI will estimate its nutrition",
+  "addFoodAiHint": "Example: Fried rice 1 plate, sweet iced tea",
+  "addFoodEstimateButton": "Estimate",
+  "addFoodAiEmptyPrompt": "Enter a food description for AI estimation",
+  "addFoodPhotoInfo": "Take a photo of your food and AI will estimate its nutrition",
+  "addFoodSelectPhoto": "Select Photo",
+  "addFoodTakePhoto": "Take Photo",
+  "addFoodPhotoHint": "Add a food description for better accuracy (optional)",
+  "addFoodPhotoEmptyPrompt": "Take or select a food photo",
+  "addFoodAnalyzePhoto": "Analyze Photo",
+  "noFoodDetected": "No food detected. Please try a clearer photo.",
+  "photoAnalysisSuccess": "Food analysis successful",
+  "premiumPhotoLockTitle": "Photo Analysis is Premium",
+  "premiumPhotoLockMessage": "Upgrade to Premium to unlock AI-powered food photo scanning",
+  "premiumPhotoLockUpgrade": "Upgrade to Premium",
+  "premiumPhotoFeatureTitle": "Unlock Photo Analysis",
+  "premiumPhotoFeatureDesc": "AI photo scanning to identify and analyze food from images.",
+  "premiumPhotoUnlockAll": "Unlock all premium features including photo analysis",
+  "addFoodSearchHint": "Search food...",
+  "addFoodSelectMultiple": "Select multiple",
+  "addFoodSelectedCount": "({count})",
+  "@addFoodSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "manualFoodNameLabel": "Food Name *",
+  "manualFoodNameHint": "Example: Fried Rice",
+  "manualFoodNameRequired": "Food name is required",
+  "manualCaloriesLabel": "Calories (kcal) *",
+  "manualCaloriesRequired": "Calories are required",
+  "manualCaloriesPositive": "Calories must be a positive number",
+  "manualProteinLabel": "Protein (g)",
+  "manualProteinPositive": "Protein must be a positive number",
+  "manualCarbsLabel": "Carbs (g)",
+  "manualCarbsPositive": "Carbs must be a positive number",
+  "manualFatLabel": "Fat (g)",
+  "manualFatPositive": "Fat must be a positive number",
+  "manualAddToList": "Add to list",
+  "manualAddToMealLabel": "Add to *",
+  "saveAllCount": "Save All ({count})",
+  "@saveAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "draftListTitle": "Food List ({count})",
+  "@draftListTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiResultsTitle": "Estimated Results ({count})",
+  "@aiResultsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addSelectedToMeal": "Add {count} items to",
+  "@addSelectedToMeal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectFoodFirst": "Select food first",
+  "addSelectedCount": "Add Selected ({count})",
+  "@addSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToMeal": "Add to",
+  "addAllCount": "Add All ({count})",
+  "@addAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchPrompt": "Search food by name or category",
+  "searchNoResults": "No results for \"{query}\"",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "aiDescriptionMin": "Enter at least 5 characters",
+  "selectMealType": "Please select a meal type",
+  "loginRequired": "You must be logged in",
+  "noFoodsToAdd": "No foods to add",
+  "addFoodLogSuccess": "Added to food log",
+  "addFoodLogFailed": "Failed to add to log",
+  "errorWithDetails": "An error occurred: {error}",
+  "@errorWithDetails": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "draftInputPending": "Press \"Add to list\" for the pending input",
+  "draftAdded": "Added to list",
+  "servingSizeSingle": "1 serving",
+  "macroProteinShort": "P",
+  "macroCarbsShort": "C",
+  "macroFatShort": "F",
+  "foodDetailServingLabel": "Serving",
+  "foodDetailServingUnit": "serving",
+  "foodDetailNutritionInfo": "Nutrition Information",
+  "addToLog": "Add to Log",
+  "homeErrorLoadingStats": "Failed to load stats",
+  "homeErrorLoadingFoodLogs": "Failed to load food logs",
+  "homeGenericUser": "User",
+  "homeCalorieLabelOver": "Over Calories",
+  "homeCalorieLabelRemaining": "Calories Left",
+  "homeCalorieConsumed": "Consumed",
+  "homeCalorieTarget": "Target",
+  "homeCalorieOverAmount": "Over by {amount} kcal",
+  "@homeCalorieOverAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "labelCarbsShort": "Carbs",
+  "homeWaterTitle": "Water Intake",
+  "homeWaterCount": "{current} / {target} glasses",
+  "@homeWaterCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWaterDecreaseError": "Failed to reduce water intake",
+  "homeWaterIncreaseError": "Failed to add water intake",
+  "homeMealsToday": "Today's Meals",
+  "homeNoMealsToday": "No meals logged today",
+  "settingsTitle": "Settings",
+  "settingsPreferencesSection": "Preferences",
+  "settingsAccountSection": "Account",
+  "settingsAboutSection": "About",
+  "settingsNotificationsSubtitle": "Enable daily notifications",
+  "settingsWaterReminderTitle": "Water reminder",
+  "settingsWaterReminderSubtitle": "Remind daily water target",
+  "settingsHapticsTitle": "Haptics",
+  "settingsHapticsSubtitle": "Subtle feedback on key actions",
+  "settingsProfileTitle": "Profile",
+  "settingsProfileSubtitle": "Back to profile",
+  "settingsResetPasswordTitle": "Reset password",
+  "settingsResetPasswordSubtitle": "Send reset email",
+  "settingsSignOutSubtitle": "Sign out of this account",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageIndonesian": "Bahasa Indonesia",
+  "settingsResetPasswordDialogTitle": "Reset Password",
+  "settingsResetPasswordSend": "Send",
+  "settingsResetPasswordEmailSent": "Reset email sent. Check your inbox.",
+  "settingsPrivacyPolicyTitle": "Privacy Policy",
+  "settingsPremiumActiveTitle": "Premium active",
+  "settingsPremiumUpgradeTitle": "Upgrade to Premium",
+  "settingsPremiumActiveSubtitle": "Enjoy all premium features without limits",
+  "settingsPremiumUpgradeSubtitle": "Unlock advanced features with no limits",
+  "settingsPremiumActiveInfo": "Premium subscription active",
+  "settingsPremiumTrialCta": "Start 14-day free trial",
+  "settingsPremiumBenefitAiTitle": "Unlimited AI Estimation",
+  "settingsPremiumBenefitAiDesc": "Scan food with AI as often as you want",
+  "settingsPremiumBenefitAnalyticsTitle": "Advanced Analytics",
+  "settingsPremiumBenefitAnalyticsDesc": "Detailed health insights with charts and stats",
+  "settingsPremiumBenefitMealPlanTitle": "Custom Meal Plans",
+  "settingsPremiumBenefitMealPlanDesc": "Create and tailor meal plans to your needs",
+  "settingsPremiumBenefitExportTitle": "Export Data (PDF/CSV)",
+  "settingsPremiumBenefitExportDesc": "Download your health data in PDF or CSV format",
+  "profileUpdateWeightTitle": "Update Weight",
+  "profileUpdateHeightTitle": "Update Height",
+  "profileWeightRangeError": "Weight must be between {min}-{max} kg",
+  "@profileWeightRangeError": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "profileHeightRangeError": "Height must be between {min}-{max} cm",
+  "@profileHeightRangeError": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "profileLoginAgain": "Please sign in again",
+  "profileNotFound": "Profile not found",
+  "profileSettingsTooltip": "Settings",
+  "profileBmiTitle": "Body Mass Index (BMI)",
+  "profileBodyDataTitle": "Body Data",
+  "profileDailyTargetTitle": "Daily Target",
+  "profileDailyCaloriesLabel": "Daily Calorie Target",
+  "profileBmrLabel": "BMR (Basal Metabolic Rate)",
+  "profileTdeeLabel": "TDEE (Total Daily Energy Expenditure)",
+  "profileActivityGoalTitle": "Activity & Goals",
+  "profileActivityLevelLabel": "Activity Level",
+  "profileFitnessGoalLabel": "Fitness Goal",
+  "profileActivityGoalHint": "To change activity or goal, please contact admin or redo onboarding",
+  "errorTitleGeneral": "Something went wrong",
+  "noConnectionTitle": "No Connection",
+  "serverErrorTitle": "Server Error",
+  "emptySearchTitle": "Not found",
+  "emptySearchSubtitle": "No results for \"{query}\".\\nTry another keyword.",
+  "@emptySearchSubtitle": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "emptyNoConnectionTitle": "No connection",
+  "emptyErrorTitle": "Something went wrong",
+  "emptyNoMealsSubtitle": "Start logging your meals today to track nutrition.",
+  "emptyHistorySubtitle": "Your food history will appear here.",
+  "emptyAddMealAction": "Add Food",
+  "mealItemCount": "- {count} item",
+  "@mealItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "validationEmailRequired": "Email cannot be empty",
+  "validationPasswordRequired": "Password cannot be empty",
+  "validationNameRequired": "Name cannot be empty",
+  "validationValueRequired": "Value cannot be empty",
+  "validationValueInvalidNumber": "Value must be a number",
+  "validationValueMin": "Minimum value is {min}",
+  "@validationValueMin": {
+    "placeholders": {
+      "min": {
+        "type": "num"
+      }
+    }
+  },
+  "validationValueMax": "Maximum value is {max}",
+  "@validationValueMax": {
+    "placeholders": {
+      "max": {
+        "type": "num"
+      }
+    }
+  },
+  "validationAgeRequired": "Age cannot be empty",
+  "validationAgeInvalid": "Age must be a number",
+  "validationAgeRange": "Age must be between {min}-{max} years",
+  "@validationAgeRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "validationWeightRequired": "Weight cannot be empty",
+  "validationWeightInvalid": "Weight must be a number",
+  "validationWeightRange": "Weight must be between {min}-{max} kg",
+  "@validationWeightRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "validationHeightRequired": "Height cannot be empty",
+  "validationHeightInvalid": "Height must be a number",
+  "validationHeightRange": "Height must be between {min}-{max} cm",
+  "@validationHeightRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "bmiCategoryUnderweight": "Underweight",
+  "bmiCategoryNormal": "Normal",
+  "bmiCategoryOverweight": "Overweight",
+  "bmiCategoryObese": "Obese",
+  "bmiUnderweightDesc": "Your weight is below ideal. Consider increasing your daily calorie intake.",
+  "bmiNormalDesc": "Your weight is ideal. Keep a healthy diet and activity.",
+  "bmiOverweightDesc": "Your weight is slightly above ideal. Consider reducing calories and increasing activity.",
+  "bmiObeseDesc": "Your weight is high. Consider consulting a nutritionist or doctor.",
+  "offlineNoConnection": "No internet connection",
+  "offlineStatus": "Offline",
+  "connectionWifi": "WiFi",
+  "connectionMobile": "Mobile",
+  "connectionEthernet": "Ethernet",
+  "tooltipShowPassword": "Show password",
+  "tooltipHidePassword": "Hide password",
+  "btnGoHome": "Go Home",
+  "errorPageNotFoundTitle": "Page Not Found",
+  "errorPageNotFoundSubtitle": "The page you are looking for does not exist.",
+  "errorTimeout": "Connection timed out. Please try again.",
+  "errorInvalidCredentials": "Email or password is incorrect. Please try again.",
+  "errorEmailNotConfirmed": "Email not confirmed. Please check your inbox.",
+  "errorEmailAlreadyRegistered": "Email already registered. Use another email or sign in.",
+  "errorUserNotFound": "User not found. Please check your email.",
+  "errorPasswordInvalid": "Password is invalid. Minimum 6 characters.",
+  "errorTooManyRequests": "Too many attempts. Please wait a moment.",
+  "errorDataExists": "Data already exists. Use different data.",
+  "errorRelatedDataNotFound": "Related data not found. Please check again.",
+  "errorDataNotFound": "Data not found.",
+  "errorPermissionDenied": "You do not have permission for this action.",
+  "errorSaveFailed": "Failed to save data. Please try again.",
+  "errorRequestCancelled": "Request was canceled.",
+  "errorInsecureConnection": "Connection is not secure. Check certificate.",
+  "errorInvalidApiKey": "Invalid API key. Please check your Spoonacular API key.",
+  "errorApiQuotaExceeded": "API quota exceeded. Please upgrade your Spoonacular plan.",
+  "errorSearchFoodFailed": "Failed to search food: {error}",
+  "@errorSearchFoodFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorSearchUnexpected": "Unexpected error while searching: {error}",
+  "@errorSearchUnexpected": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorFoodDetailsFailed": "Failed to get food details: {error}",
+  "@errorFoodDetailsFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorEstimateFoodFailed": "Failed to estimate food: {error}",
+  "@errorEstimateFoodFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorUserNotAuthenticated": "User not authenticated.",
+  "analyticsTitle": "Analytics",
+  "analyticsTabSummary": "Summary",
+  "analyticsTabTrends": "Trends",
+  "analyticsTabInsights": "Insights",
+  "range7Days": "7 days",
+  "range30Days": "30 days",
+  "range90Days": "90 days",
+  "analyticsCaloriesTitle": "Calories Overview",
+  "analyticsAvgCalories": "Average calories",
+  "analyticsTargetCalories": "Target: {value} kcal",
+  "@analyticsTargetCalories": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "analyticsMacroTitle": "Macro Balance",
+  "analyticsWaterTitle": "Hydration",
+  "analyticsAvgWater": "Average water",
+  "analyticsTargetWater": "Target: {value} glasses",
+  "@analyticsTargetWater": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "analyticsWeightTitle": "Weight & BMI",
+  "analyticsNoWeightLogsSubtitle": "Start logging your weight to see trends.",
+  "analyticsAddWeight": "Add weight",
+  "analyticsLatestWeight": "Latest weight",
+  "analyticsLatestBmi": "Latest BMI",
+  "analyticsWeightChange": "Change",
+  "analyticsWeightNoChange": "No change",
+  "analyticsRecentWeights": "Recent entries",
+  "trendCaloriesTitle": "Calorie trend",
+  "trendMacroTitle": "Macro trend",
+  "trendWeightTitle": "Weight trend",
+  "trendBmiTitle": "BMI trend",
+  "emptyNoInsights": "No insights yet.",
+  "analyticsInsightsTitle": "Insights",
+  "insightCaloriesOverTitle": "Calories often high",
+  "insightCaloriesOverDesc": "Average intake {value} kcal, above target.",
+  "@insightCaloriesOverDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightCaloriesUnderTitle": "Calories often low",
+  "insightCaloriesUnderDesc": "Average intake {value} kcal, below target.",
+  "@insightCaloriesUnderDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightProteinLowTitle": "Protein is low",
+  "insightProteinLowDesc": "Average protein {value} g, below target.",
+  "@insightProteinLowDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightWaterLowTitle": "Hydration is low",
+  "insightWaterLowDesc": "Average water {value} glasses per day.",
+  "@insightWaterLowDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightWeightUpTitle": "Weight trending up",
+  "insightWeightUpDesc": "Weight increased by {value} kg.",
+  "@insightWeightUpDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightWeightDownTitle": "Weight trending down",
+  "insightWeightDownDesc": "Weight decreased by {value} kg.",
+  "@insightWeightDownDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "weightLogAddTitle": "Add weight",
+  "weightLogEditTitle": "Edit weight",
+  "weightLogInputLabel": "Weight",
+  "weightLogInvalidRange": "Weight must be between {min}-{max} kg",
+  "@weightLogInvalidRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "weightLogNotesLabel": "Notes (optional)",
+  "weightLogDateLabel": "Date: {date}",
+  "@weightLogDateLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "weightLogPickDate": "Pick date",
+  "unitGlass": "glasses",
+  "premiumTitle": "Premium",
+  "premiumHeroTitle": "Unlock your nutrition edge",
+  "premiumHeroSubtitle": "Advanced analytics, smarter AI, and meal planning.",
+  "premiumTrialBadge": "7-day free trial",
+  "premiumActiveLabel": "Premium active",
+  "premiumSectionBenefits": "What's included",
+  "premiumBenefitAnalyticsTitle": "Analytics Pro",
+  "premiumBenefitAnalyticsDesc": "30/90-day trends, deeper insights, and goals.",
+  "premiumBenefitAiTitle": "AI Pro",
+  "premiumBenefitAiDesc": "Multi-item estimation with smarter portions.",
+  "premiumBenefitPhotoTitle": "Photo Estimation",
+  "premiumBenefitPhotoDesc": "Estimate calories from a food photo.",
+  "premiumBenefitMealPlanTitle": "Meal Planning",
+  "premiumBenefitMealPlanDesc": "Weekly plans matched to your targets.",
+  "premiumBenefitReminderTitle": "Smart Reminders",
+  "premiumBenefitReminderDesc": "Flexible reminders for water, meals, and weigh-ins.",
+  "premiumBenefitProgressTitle": "Progress Tools",
+  "premiumBenefitProgressDesc": "Detailed BMI and weight trends.",
+  "premiumSectionPricing": "Pricing",
+  "premiumPlanMonthly": "Monthly",
+  "premiumPlanYearly": "Yearly",
+  "premiumPriceMonthly": "$1.5",
+  "premiumPriceYearly": "$12.57",
+  "premiumPriceYearlyOriginal": "$17.96",
+  "premiumYearlySavings": "Save 30%",
+  "premiumCtaStart": "Start Premium",
+  "premiumManage": "Manage subscription",
+  "premiumCancelAnytime": "Cancel anytime. No hidden fees.",
+  "premiumSectionFaq": "FAQ",
+  "premiumFaqCancelTitle": "Can I cancel anytime?",
+  "premiumFaqCancelDesc": "Yes. You can cancel from your store account and keep access until the end of the period.",
+  "premiumFaqFreeTitle": "Is the free plan still available?",
+  "premiumFaqFreeDesc": "Yes. You can keep using core tracking features for free.",
+  "premiumFaqDiffTitle": "What makes Premium different?",
+  "premiumFaqDiffDesc": "Premium unlocks advanced analytics, AI features, and planning tools.",
+  "premiumNotAvailable": "Premium checkout is not available yet.",
+  "premiumRestore": "Restore purchases",
+  "premiumPurchaseSuccess": "Premium is active. Enjoy!",
+  "premiumRestoreSuccess": "Purchases restored.",
+  "premiumPurchaseCancelled": "Purchase cancelled."
+}

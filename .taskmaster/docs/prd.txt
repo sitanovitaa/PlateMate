@@ -1,0 +1,83 @@
+PRD FINAL: PlateMate - AI-Powered Nutrition Tracker
+1. Identitas Produk
+Nama Aplikasi: PlateMate
+
+Tagline: "Eat Smarter, Live Better with AI"
+
+Tujuan Utama: Membantu pengguna mencapai target berat badan melalui penghitungan kalori harian yang dipersonalisasi, integrasi API nutrisi, dan estimator makanan berbasis AI.
+
+2. Tech Stack & Arsitektur
+Framework: Flutter (Mobile)
+
+State Management: Riverpod (untuk skalabilitas dan kemudahan pengujian)
+
+Backend & Database: Supabase (Auth & User Profile)
+
+AI Integration: Google Gemini AI API (Package: google_generative_ai)
+
+Data Nutrisi: Spoonacular API 
+
+Arsitektur Kode: MVVM (Model-View-ViewModel)
+
+lib/models: Struktur data.
+
+lib/views: UI Archetypes.
+
+lib/providers: Logika bisnis dan state management.
+
+lib/services: Komunikasi API & Supabase.
+
+3. Fitur Utama & Archetype Screen
+A. Archetype: Login & Register (Auth)
+Fitur: Autentikasi menggunakan Supabase Auth.
+
+Onboarding Flow: * Input Nama, Jenis Kelamin, Usia, Berat Badan (kg), dan Tinggi Badan (cm).
+
+Logic: Aplikasi otomatis menghitung BMR (Mifflin-St Jeor) dan TDEE (Total Daily Energy Expenditure) untuk menentukan target kalori harian.
+
+Pilihan Target: Lose Weight (-500 kkal), Maintain (0 kkal), Gain Weight (+500 kkal).
+
+B. Archetype: Stream (Dashboard)
+Fitur Utama:
+
+Ring Chart: Visualisasi lingkaran di tengah yang menunjukkan: Target - Terpakai = Sisa Kalori.
+
+Nutrient Progress Bar: Bar kecil untuk Protein, Karbohidrat, dan Lemak.
+
+Water Tracker: Tombol (+) cepat untuk mencatat asupan air (gelas).
+
+Meal List: Daftar makanan yang sudah dimakan hari ini dikelompokkan berdasarkan waktu (Sarapan, Makan Siang, dll).
+
+C. Archetype: Detail (Nutritional Info)
+Fitur:
+
+Menampilkan detail lengkap satu item makanan (dari hasil pencarian).
+
+Hero Animation: Transisi gambar makanan dari list ke halaman detail.
+
+Informasi porsi (Serving size) yang bisa diatur jumlahnya oleh user.
+
+D. Archetype: Creation (AI & Manual Logging)
+Fitur AI Estimator: * Input teks bebas (Contoh: "Makan bakso 1 mangkok dan es teh").
+
+Aplikasi mengirim teks ke Gemini AI dan menerima output JSON berisi estimasi kalori dan makronutrisi.
+
+Custom Food: Input manual jika data tidak ditemukan di API.
+
+E. Archetype: Profile & Statistics
+Fitur:
+
+Statistik BMI (Body Mass Index) dengan indikator warna (Normal, Overweight, dsb).
+
+Update data BB dan TB terbaru.
+
+4. Spesifikasi UI & Animasi
+Warna: Utama (Hijau Mint - melambangkan kesehatan), Aksen (Oranye - melambangkan energi).
+
+Animasi (Micro-interactions):
+
+Chart Animation: Ring chart terisi perlahan saat halaman utama dibuka (Tween Animation).
+
+Feedback Animation: Efek getar halus (haptic) atau animasi pop saat menambah air atau makanan.
+
+Loading Shimmer: Efek bayangan bergerak saat menunggu data dari API.

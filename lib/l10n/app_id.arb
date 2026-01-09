@@ -1,0 +1,803 @@
+{
+  "@@locale": "id",
+  "appName": "PlateMate",
+  "appTagline": "Makan lebih pintar, hidup lebih baik dengan AI",
+  "appDescription": "Pendamping nutrisi bertenaga AI untuk pola makan lebih sehat",
+  "mealBreakfast": "Sarapan",
+  "mealLunch": "Makan Siang",
+  "mealDinner": "Makan Malam",
+  "mealSnack": "Snack",
+  "goalLoseWeight": "Turunkan Berat",
+  "goalMaintainWeight": "Pertahankan",
+  "goalGainWeight": "Naikkan Berat",
+  "btnContinue": "Lanjutkan",
+  "btnNext": "Berikutnya",
+  "btnBack": "Kembali",
+  "btnSave": "Simpan",
+  "btnCancel": "Batal",
+  "btnDelete": "Hapus",
+  "btnEdit": "Edit",
+  "btnConfirm": "Konfirmasi",
+  "btnSubmit": "Kirim",
+  "btnRetry": "Coba Lagi",
+  "btnDone": "Selesai",
+  "btnSkip": "Lewati",
+  "btnOk": "OK",
+  "btnYes": "Ya",
+  "btnNo": "Tidak",
+  "btnClose": "Tutup",
+  "btnLogout": "Keluar",
+  "btnLogin": "Masuk",
+  "btnSignUp": "Daftar",
+  "labelName": "Nama",
+  "labelEmail": "Email",
+  "labelPassword": "Kata Sandi",
+  "labelConfirmPassword": "Konfirmasi Kata Sandi",
+  "labelAge": "Usia",
+  "labelGender": "Jenis Kelamin",
+  "labelHeight": "Tinggi Badan",
+  "labelWeight": "Berat Badan",
+  "labelGoal": "Target",
+  "labelCalories": "Kalori",
+  "labelProtein": "Protein",
+  "labelCarbs": "Karbohidrat",
+  "labelFat": "Lemak",
+  "labelFiber": "Serat",
+  "genderMale": "Pria",
+  "genderFemale": "Wanita",
+  "bmiUnderweight": "Kurus",
+  "bmiNormal": "Normal",
+  "bmiOverweight": "Kelebihan Berat",
+  "bmiObese": "Obesitas",
+  "errorGeneral": "Terjadi kesalahan. Silakan coba lagi.",
+  "errorNetwork": "Koneksi internet bermasalah. Periksa jaringan Anda.",
+  "errorServer": "Server sedang bermasalah. Coba lagi nanti.",
+  "errorAuth": "Autentikasi gagal. Silakan login kembali.",
+  "errorInvalidInput": "Input tidak valid. Periksa kembali data Anda.",
+  "errorEmailInvalid": "Format email tidak valid.",
+  "errorPasswordShort": "Kata sandi minimal 6 karakter.",
+  "errorPasswordMismatch": "Kata sandi tidak cocok.",
+  "errorFieldRequired": "Field ini wajib diisi.",
+  "errorImagePick": "Gagal memilih gambar.",
+  "errorCameraPermission": "Izin kamera diperlukan.",
+  "errorGalleryPermission": "Izin galeri diperlukan.",
+  "successSaved": "Data berhasil disimpan.",
+  "successUpdated": "Data berhasil diperbarui.",
+  "successDeleted": "Data berhasil dihapus.",
+  "successLogin": "Login berhasil.",
+  "successSignUp": "Pendaftaran berhasil.",
+  "successLogout": "Logout berhasil.",
+  "loadingPleaseWait": "Mohon tunggu...",
+  "loadingData": "Memuat data...",
+  "loadingImage": "Memuat gambar...",
+  "loadingAnalyzing": "Menganalisis makanan...",
+  "loadingProcessing": "Memproses...",
+  "emptyNoData": "Tidak ada data.",
+  "emptyNoMeals": "Belum ada data makanan.",
+  "emptyNoHistory": "Belum ada riwayat.",
+  "emptyNoNotifications": "Tidak ada notifikasi.",
+  "dialogConfirmation": "Konfirmasi",
+  "dialogError": "Error",
+  "dialogSuccess": "Berhasil",
+  "dialogWarning": "Peringatan",
+  "dialogInfo": "Informasi",
+  "unitKg": "kg",
+  "unitCm": "cm",
+  "unitCal": "kkal",
+  "unitGram": "g",
+  "unitMl": "ml",
+  "unitYears": "tahun",
+  "navHome": "Beranda",
+  "navScan": "Scan",
+  "navHistory": "Laporan",
+  "navPremium": "Premium",
+  "navProfile": "Profil",
+  "navSettings": "Pengaturan",
+  "profilePersonalInfo": "Informasi Pribadi",
+  "profileHealthData": "Data Kesehatan",
+  "profileGoals": "Target Kesehatan",
+  "profilePrivacy": "Privasi",
+  "profileAbout": "Tentang",
+  "settingsLanguage": "Bahasa",
+  "settingsNotifications": "Notifikasi",
+  "settingsTheme": "Tema",
+  "settingsPrivacy": "Privasi",
+  "settingsTerms": "Syarat & Ketentuan",
+  "settingsHelp": "Bantuan",
+  "onboardingWelcome": "Selamat datang di PlateMate",
+  "onboardingTitle1": "Scan Makanan Anda",
+  "onboardingDesc1": "Ambil foto makanan dan dapatkan info nutrisi lengkap secara instan",
+  "onboardingTitle2": "Lacak Kalori Harian",
+  "onboardingDesc2": "Pantau asupan kalori dan nutrisi Anda setiap hari",
+  "onboardingTitle3": "Capai Target Kesehatan",
+  "onboardingDesc3": "Dapatkan rekomendasi personal untuk mencapai goal Anda",
+  "scanTitle": "Scan Makanan",
+  "scanInstruction": "Ambil foto makanan atau pilih dari galeri",
+  "scanTakePhoto": "Ambil Foto",
+  "scanFromGallery": "Pilih dari Galeri",
+  "scanAnalyzing": "Menganalisis makanan Anda...",
+  "scanResult": "Hasil Analisis",
+  "confirmDelete": "Apakah Anda yakin ingin menghapus?",
+  "confirmLogout": "Apakah Anda yakin ingin keluar?",
+  "confirmCancel": "Apakah Anda yakin ingin membatalkan?",
+  "loginNoAccount": "Belum punya akun?",
+  "registerHaveAccount": "Sudah punya akun?",
+  "emailHint": "nama@email.com",
+  "passwordHint": "Masukkan password",
+  "confirmPasswordHint": "Konfirmasi password",
+  "registerTitle": "Buat Akun",
+  "registerSubtitle": "Mulai perjalanan sehatmu",
+  "errorConfirmPasswordRequired": "Konfirmasi password tidak boleh kosong.",
+  "onboardingStartNow": "Mulai Sekarang",
+  "onboardingStepLabel": "Langkah {current} dari {total}",
+  "@onboardingStepLabel": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingNameTitle": "Siapa namamu?",
+  "onboardingNameHint": "Masukkan nama lengkap",
+  "onboardingGenderTitle": "Jenis kelaminmu?",
+  "onboardingAgeTitle": "Berapa usiamu?",
+  "onboardingAgeHint": "Masukkan usia",
+  "onboardingAgeNote": "Usia harus antara {min}-{max} tahun",
+  "@onboardingAgeNote": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingWeightTitle": "Berapa berat badanmu?",
+  "onboardingWeightHint": "Masukkan berat badan",
+  "onboardingWeightNote": "Berat badan harus antara {min}-{max} kg",
+  "@onboardingWeightNote": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingHeightTitle": "Berapa tinggi badanmu?",
+  "onboardingHeightHint": "Masukkan tinggi badan",
+  "onboardingHeightNote": "Tinggi badan harus antara {min}-{max} cm",
+  "@onboardingHeightNote": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingActivityTitle": "Seberapa aktif kamu?",
+  "onboardingGoalTitle": "Apa tujuanmu?",
+  "onboardingSummaryTitle": "Hasil Kalkulasi",
+  "onboardingSummaryProfileTitle": "Profil",
+  "onboardingSummaryName": "Nama: {name}",
+  "@onboardingSummaryName": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "onboardingSummaryGender": "Jenis Kelamin: {gender}",
+  "@onboardingSummaryGender": {
+    "placeholders": {
+      "gender": {}
+    }
+  },
+  "onboardingSummaryAge": "Usia: {age} tahun",
+  "@onboardingSummaryAge": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingSummaryWeight": "Berat: {weight} kg",
+  "@onboardingSummaryWeight": {
+    "placeholders": {
+      "weight": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryHeight": "Tinggi: {height} cm",
+  "@onboardingSummaryHeight": {
+    "placeholders": {
+      "height": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryBmiTitle": "Indeks Massa Tubuh (BMI)",
+  "onboardingSummaryBmiValue": "BMI: {value}",
+  "@onboardingSummaryBmiValue": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryBmiCategory": "Kategori: {category}",
+  "@onboardingSummaryBmiCategory": {
+    "placeholders": {
+      "category": {}
+    }
+  },
+  "onboardingSummaryMetabolismTitle": "Metabolisme",
+  "onboardingSummaryBmr": "BMR: {value} kkal/hari",
+  "@onboardingSummaryBmr": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryTdee": "TDEE: {value} kkal/hari",
+  "@onboardingSummaryTdee": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryGoalTitle": "Target Harian",
+  "onboardingSummaryGoal": "Tujuan: {goal}",
+  "@onboardingSummaryGoal": {
+    "placeholders": {
+      "goal": {}
+    }
+  },
+  "onboardingSummaryCalories": "Target Kalori: {value} kkal/hari",
+  "@onboardingSummaryCalories": {
+    "placeholders": {
+      "value": {
+        "type": "num"
+      }
+    }
+  },
+  "onboardingSummaryPlaceholder": "Lengkapi data pada langkah sebelumnya untuk melihat hasil kalkulasi.",
+  "onboardingErrorUserNotFound": "User tidak ditemukan. Silakan login kembali.",
+  "onboardingErrorIncompleteData": "Data belum lengkap. Silakan lengkapi semua langkah.",
+  "onboardingErrorSaveProfileFailed": "Gagal menyimpan profil. Silakan coba lagi.",
+  "activitySedentaryLabel": "Tidak Aktif",
+  "activityLightLabel": "Sedikit Aktif",
+  "activityModerateLabel": "Cukup Aktif",
+  "activityActiveLabel": "Aktif",
+  "activityVeryActiveLabel": "Sangat Aktif",
+  "activitySedentaryDesc": "Jarang olahraga, aktivitas ringan",
+  "activityLightDesc": "Olahraga 1-2x per minggu",
+  "activityModerateDesc": "Olahraga 3-5x per minggu",
+  "activityActiveDesc": "Olahraga 6-7x per minggu",
+  "activityVeryActiveDesc": "Atlet, olahraga keras setiap hari",
+  "goalLoseDesc": "Defisit 500 kalori per hari",
+  "goalMaintainDesc": "Pertahankan kalori harian",
+  "goalGainDesc": "Surplus 500 kalori per hari",
+  "addFoodTitle": "Tambah Makanan",
+  "addFoodTabAi": "AI",
+  "addFoodTabSearch": "Cari",
+  "addFoodTabManual": "Manual",
+  "addFoodTabPhoto": "Foto",
+  "addFoodAiInfo": "Deskripsikan makanan Anda dan AI akan mengestimasi nutrisinya",
+  "addFoodAiHint": "Contoh: Nasi goreng 1 piring, es teh manis",
+  "addFoodEstimateButton": "Estimasi",
+  "addFoodAiEmptyPrompt": "Masukkan deskripsi makanan untuk estimasi AI",
+  "addFoodSearchHint": "Cari makanan...",
+  "addFoodSelectMultiple": "Pilih banyak",
+  "addFoodSelectedCount": "({count})",
+  "@addFoodSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "manualFoodNameLabel": "Nama Makanan *",
+  "manualFoodNameHint": "Contoh: Nasi Goreng",
+  "manualFoodNameRequired": "Nama makanan wajib diisi",
+  "manualCaloriesLabel": "Kalori (kkal) *",
+  "manualCaloriesRequired": "Kalori wajib diisi",
+  "manualCaloriesPositive": "Kalori harus berupa angka positif",
+  "manualProteinLabel": "Protein (g)",
+  "manualProteinPositive": "Protein harus berupa angka positif",
+  "manualCarbsLabel": "Karbohidrat (g)",
+  "manualCarbsPositive": "Karbohidrat harus berupa angka positif",
+  "manualFatLabel": "Lemak (g)",
+  "manualFatPositive": "Lemak harus berupa angka positif",
+  "manualAddToList": "Tambah ke daftar",
+  "manualAddToMealLabel": "Tambahkan ke *",
+  "saveAllCount": "Simpan Semua ({count})",
+  "@saveAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "draftListTitle": "Daftar Makanan ({count})",
+  "@draftListTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiResultsTitle": "Hasil Estimasi ({count})",
+  "@aiResultsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addSelectedToMeal": "Tambahkan {count} item ke",
+  "@addSelectedToMeal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectFoodFirst": "Pilih makanan terlebih dahulu",
+  "addSelectedCount": "Tambah Terpilih ({count})",
+  "@addSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addToMeal": "Tambahkan ke",
+  "addAllCount": "Tambah Semua ({count})",
+  "@addAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchPrompt": "Cari makanan menggunakan nama atau kategori",
+  "searchNoResults": "Tidak ada hasil untuk \"{query}\"",
+  "@searchNoResults": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "aiDescriptionMin": "Masukkan deskripsi minimal 5 karakter",
+  "selectMealType": "Silakan pilih jenis makanan",
+  "loginRequired": "Anda harus login terlebih dahulu",
+  "noFoodsToAdd": "Tidak ada makanan untuk ditambahkan",
+  "addFoodLogSuccess": "Berhasil ditambahkan ke log makanan",
+  "addFoodLogFailed": "Gagal menambahkan ke log",
+  "errorWithDetails": "Terjadi kesalahan: {error}",
+  "@errorWithDetails": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "draftInputPending": "Tekan \"Tambah ke daftar\" untuk input yang masih ada",
+  "draftAdded": "Ditambahkan ke daftar",
+  "addFoodPhotoInfo": "Ambil foto makanan dan AI akan memperkirakan nutrisinya",
+  "addFoodSelectPhoto": "Pilih Foto",
+  "addFoodTakePhoto": "Ambil Foto",
+  "addFoodPhotoHint": "Tambahkan deskripsi makanan untuk akurasi lebih baik (opsional)",
+  "addFoodPhotoEmptyPrompt": "Ambil atau pilih foto makanan Anda",
+  "addFoodAnalyzePhoto": "Analisis Foto",
+  "noFoodDetected": "Tidak ada makanan terdeteksi. Silakan coba dengan foto yang lebih jelas.",
+  "photoAnalysisSuccess": "Analisis makanan berhasil",
+  "premiumPhotoLockTitle": "Analisis Foto adalah Premium",
+  "premiumPhotoLockMessage": "Upgrade ke Premium untuk membuka pemindaian foto makanan bertenaga AI",
+  "premiumPhotoLockUpgrade": "Upgrade ke Premium",
+  "premiumPhotoFeatureTitle": "Buka Analisis Foto",
+  "premiumPhotoFeatureDesc": "Pemindaian foto menggunakan AI canggih untuk mengidentifikasi dan menganalisis makanan dari gambar.",
+  "premiumPhotoUnlockAll": "Buka semua fitur premium termasuk analisis foto",
+  "servingSizeSingle": "1 porsi",
+  "macroProteinShort": "P",
+  "macroCarbsShort": "C",
+  "macroFatShort": "F",
+  "foodDetailServingLabel": "Porsi",
+  "foodDetailServingUnit": "porsi",
+  "foodDetailNutritionInfo": "Informasi Nutrisi",
+  "addToLog": "Tambah ke Log",
+  "homeErrorLoadingStats": "Gagal memuat statistik",
+  "homeErrorLoadingFoodLogs": "Gagal memuat log makanan",
+  "homeGenericUser": "Pengguna",
+  "homeCalorieLabelOver": "Melebihi Kalori",
+  "homeCalorieLabelRemaining": "Sisa Kalori",
+  "homeCalorieConsumed": "Terkonsumsi",
+  "homeCalorieTarget": "Target",
+  "homeCalorieOverAmount": "Kelebihan {amount} kkal",
+  "@homeCalorieOverAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "labelCarbsShort": "Karbo",
+  "homeWaterTitle": "Air Minum",
+  "homeWaterCount": "{current} / {target} gelas",
+  "@homeWaterCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "homeWaterDecreaseError": "Gagal mengurangi air minum",
+  "homeWaterIncreaseError": "Gagal menambahkan air minum",
+  "homeMealsToday": "Makanan Hari Ini",
+  "homeNoMealsToday": "Belum ada makanan yang dicatat hari ini",
+  "settingsTitle": "Pengaturan",
+  "settingsPreferencesSection": "Preferensi",
+  "settingsAccountSection": "Akun",
+  "settingsAboutSection": "Tentang",
+  "settingsNotificationsSubtitle": "Aktifkan notifikasi harian",
+  "settingsWaterReminderTitle": "Pengingat minum air",
+  "settingsWaterReminderSubtitle": "Ingatkan target minum harian",
+  "settingsHapticsTitle": "Getaran",
+  "settingsHapticsSubtitle": "Getaran ringan saat aksi penting",
+  "settingsProfileTitle": "Profil",
+  "settingsProfileSubtitle": "Kembali ke profil",
+  "settingsResetPasswordTitle": "Ubah kata sandi",
+  "settingsResetPasswordSubtitle": "Kirim email reset password",
+  "settingsSignOutSubtitle": "Keluar dari akun",
+  "settingsLanguageEnglish": "English",
+  "settingsLanguageIndonesian": "Bahasa Indonesia",
+  "settingsResetPasswordDialogTitle": "Reset Kata Sandi",
+  "settingsResetPasswordSend": "Kirim",
+  "settingsResetPasswordEmailSent": "Email reset kata sandi dikirim.",
+  "settingsPrivacyPolicyTitle": "Kebijakan Privasi",
+  "settingsPremiumActiveTitle": "Premium aktif",
+  "settingsPremiumUpgradeTitle": "Upgrade ke Premium",
+  "settingsPremiumActiveSubtitle": "Nikmati semua fitur premium tanpa batasan",
+  "settingsPremiumUpgradeSubtitle": "Buka semua fitur canggih dan tanpa batasan",
+  "settingsPremiumActiveInfo": "Langganan premium aktif",
+  "settingsPremiumTrialCta": "Mulai Gratis 14 Hari",
+  "settingsPremiumBenefitAiTitle": "Estimasi AI Tidak Terbatas",
+  "settingsPremiumBenefitAiDesc": "Scan makanan dengan AI sebanyak yang Anda mau",
+  "settingsPremiumBenefitAnalyticsTitle": "Analitik Canggih",
+  "settingsPremiumBenefitAnalyticsDesc": "Wawasan kesehatan mendetail dengan grafik dan statistik",
+  "settingsPremiumBenefitMealPlanTitle": "Meal Plan Kustom",
+  "settingsPremiumBenefitMealPlanDesc": "Buat dan sesuaikan rencana makan sesuai kebutuhan Anda",
+  "settingsPremiumBenefitExportTitle": "Export Data (PDF/CSV)",
+  "settingsPremiumBenefitExportDesc": "Unduh data kesehatan Anda dalam format PDF atau CSV",
+  "profileUpdateWeightTitle": "Perbarui Berat Badan",
+  "profileUpdateHeightTitle": "Perbarui Tinggi Badan",
+  "profileWeightRangeError": "Berat harus antara {min}-{max} kg",
+  "@profileWeightRangeError": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "profileHeightRangeError": "Tinggi harus antara {min}-{max} cm",
+  "@profileHeightRangeError": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "profileLoginAgain": "Silakan login kembali",
+  "profileNotFound": "Profil tidak ditemukan",
+  "profileSettingsTooltip": "Pengaturan",
+  "profileBmiTitle": "Indeks Massa Tubuh (BMI)",
+  "profileBodyDataTitle": "Data Tubuh",
+  "profileDailyTargetTitle": "Target Harian",
+  "profileDailyCaloriesLabel": "Target Kalori Harian",
+  "profileBmrLabel": "BMR (Basal Metabolic Rate)",
+  "profileTdeeLabel": "TDEE (Total Daily Energy Expenditure)",
+  "profileActivityGoalTitle": "Aktivitas & Goal",
+  "profileActivityLevelLabel": "Tingkat Aktivitas",
+  "profileFitnessGoalLabel": "Tujuan Fitness",
+  "profileActivityGoalHint": "Untuk mengubah aktivitas dan goal, silakan hubungi admin atau lakukan onboarding ulang",
+  "errorTitleGeneral": "Terjadi Kesalahan",
+  "noConnectionTitle": "Tidak Ada Koneksi",
+  "serverErrorTitle": "Server Bermasalah",
+  "emptySearchTitle": "Tidak ditemukan",
+  "emptySearchSubtitle": "Tidak ada hasil untuk \"{query}\".\nCoba kata kunci lain.",
+  "@emptySearchSubtitle": {
+    "placeholders": {
+      "query": {}
+    }
+  },
+  "emptyNoConnectionTitle": "Tidak ada koneksi",
+  "emptyErrorTitle": "Terjadi kesalahan",
+  "emptyNoMealsSubtitle": "Mulai catat makanan Anda hari ini untuk melacak nutrisi.",
+  "emptyHistorySubtitle": "Riwayat makanan Anda akan muncul di sini.",
+  "emptyAddMealAction": "Tambah Makanan",
+  "mealItemCount": "- {count} item",
+  "@mealItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "validationEmailRequired": "Email tidak boleh kosong",
+  "validationPasswordRequired": "Password tidak boleh kosong",
+  "validationNameRequired": "Nama tidak boleh kosong",
+  "validationValueRequired": "Nilai tidak boleh kosong",
+  "validationValueInvalidNumber": "Nilai harus berupa angka",
+  "validationValueMin": "Nilai minimal {min}",
+  "@validationValueMin": {
+    "placeholders": {
+      "min": {
+        "type": "num"
+      }
+    }
+  },
+  "validationValueMax": "Nilai maksimal {max}",
+  "@validationValueMax": {
+    "placeholders": {
+      "max": {
+        "type": "num"
+      }
+    }
+  },
+  "validationAgeRequired": "Usia tidak boleh kosong",
+  "validationAgeInvalid": "Usia harus berupa angka",
+  "validationAgeRange": "Usia harus antara {min}-{max} tahun",
+  "@validationAgeRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "validationWeightRequired": "Berat badan tidak boleh kosong",
+  "validationWeightInvalid": "Berat badan harus berupa angka",
+  "validationWeightRange": "Berat badan harus antara {min}-{max} kg",
+  "@validationWeightRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "validationHeightRequired": "Tinggi badan tidak boleh kosong",
+  "validationHeightInvalid": "Tinggi badan harus berupa angka",
+  "validationHeightRange": "Tinggi badan harus antara {min}-{max} cm",
+  "@validationHeightRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "bmiCategoryUnderweight": "Kekurangan Berat Badan",
+  "bmiCategoryNormal": "Normal",
+  "bmiCategoryOverweight": "Kelebihan Berat Badan",
+  "bmiCategoryObese": "Obesitas",
+  "bmiUnderweightDesc": "Berat badan Anda kurang dari ideal. Pertimbangkan untuk menambah asupan kalori harian.",
+  "bmiNormalDesc": "Berat badan Anda ideal! Pertahankan pola makan dan aktivitas fisik yang sehat.",
+  "bmiOverweightDesc": "Berat badan Anda sedikit berlebih. Pertimbangkan untuk mengurangi kalori dan meningkatkan aktivitas fisik.",
+  "bmiObeseDesc": "Berat badan Anda berlebih. Disarankan untuk berkonsultasi dengan ahli gizi atau dokter.",
+  "offlineNoConnection": "Tidak ada koneksi internet",
+  "offlineStatus": "Offline",
+  "connectionWifi": "WiFi",
+  "connectionMobile": "Seluler",
+  "connectionEthernet": "Ethernet",
+  "tooltipShowPassword": "Tampilkan kata sandi",
+  "tooltipHidePassword": "Sembunyikan kata sandi",
+  "btnGoHome": "Ke Beranda",
+  "errorPageNotFoundTitle": "Halaman tidak ditemukan",
+  "errorPageNotFoundSubtitle": "Halaman yang Anda cari tidak tersedia.",
+  "errorTimeout": "Koneksi timeout. Silakan coba lagi.",
+  "errorInvalidCredentials": "Email atau password salah. Silakan coba lagi.",
+  "errorEmailNotConfirmed": "Email belum dikonfirmasi. Periksa inbox Anda.",
+  "errorEmailAlreadyRegistered": "Email sudah terdaftar. Gunakan email lain atau login.",
+  "errorUserNotFound": "Pengguna tidak ditemukan. Periksa email Anda.",
+  "errorPasswordInvalid": "Password tidak valid. Minimal 6 karakter.",
+  "errorTooManyRequests": "Terlalu banyak percobaan. Tunggu beberapa saat.",
+  "errorDataExists": "Data sudah ada. Gunakan data yang berbeda.",
+  "errorRelatedDataNotFound": "Data terkait tidak ditemukan. Periksa kembali.",
+  "errorDataNotFound": "Data tidak ditemukan.",
+  "errorPermissionDenied": "Anda tidak memiliki izin untuk aksi ini.",
+  "errorSaveFailed": "Gagal menyimpan data. Silakan coba lagi.",
+  "errorRequestCancelled": "Permintaan dibatalkan.",
+  "errorInsecureConnection": "Koneksi tidak aman. Periksa sertifikat.",
+  "errorInvalidApiKey": "API key tidak valid. Periksa API key Spoonacular Anda.",
+  "errorApiQuotaExceeded": "Kuota API habis. Silakan upgrade paket Spoonacular Anda.",
+  "errorSearchFoodFailed": "Gagal mencari makanan: {error}",
+  "@errorSearchFoodFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorSearchUnexpected": "Terjadi kesalahan saat mencari: {error}",
+  "@errorSearchUnexpected": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorFoodDetailsFailed": "Gagal mendapatkan detail makanan: {error}",
+  "@errorFoodDetailsFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorEstimateFoodFailed": "Gagal memperkirakan makanan: {error}",
+  "@errorEstimateFoodFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "errorUserNotAuthenticated": "Pengguna belum login.",
+  "analyticsTitle": "Analitik",
+  "analyticsTabSummary": "Ringkasan",
+  "analyticsTabTrends": "Tren",
+  "analyticsTabInsights": "Insight",
+  "range7Days": "7 hari",
+  "range30Days": "30 hari",
+  "range90Days": "90 hari",
+  "analyticsCaloriesTitle": "Ringkasan Kalori",
+  "analyticsAvgCalories": "Rata-rata kalori",
+  "analyticsTargetCalories": "Target: {value} kkal",
+  "@analyticsTargetCalories": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "analyticsMacroTitle": "Keseimbangan Makro",
+  "analyticsWaterTitle": "Hidrasi",
+  "analyticsAvgWater": "Rata-rata air",
+  "analyticsTargetWater": "Target: {value} gelas",
+  "@analyticsTargetWater": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "analyticsWeightTitle": "Berat & BMI",
+  "analyticsNoWeightLogsSubtitle": "Catat berat badan untuk melihat tren.",
+  "analyticsAddWeight": "Tambah berat",
+  "analyticsLatestWeight": "Berat terakhir",
+  "analyticsLatestBmi": "BMI terakhir",
+  "analyticsWeightChange": "Perubahan",
+  "analyticsWeightNoChange": "Tidak ada perubahan",
+  "analyticsRecentWeights": "Catatan terbaru",
+  "trendCaloriesTitle": "Tren kalori",
+  "trendMacroTitle": "Tren makro",
+  "trendWeightTitle": "Tren berat",
+  "trendBmiTitle": "Tren BMI",
+  "emptyNoInsights": "Belum ada insight.",
+  "analyticsInsightsTitle": "Insight",
+  "insightCaloriesOverTitle": "Kalori sering berlebih",
+  "insightCaloriesOverDesc": "Rata-rata {value} kkal, di atas target.",
+  "@insightCaloriesOverDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightCaloriesUnderTitle": "Kalori sering rendah",
+  "insightCaloriesUnderDesc": "Rata-rata {value} kkal, di bawah target.",
+  "@insightCaloriesUnderDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightProteinLowTitle": "Protein rendah",
+  "insightProteinLowDesc": "Rata-rata protein {value} g, di bawah target.",
+  "@insightProteinLowDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightWaterLowTitle": "Hidrasi kurang",
+  "insightWaterLowDesc": "Rata-rata {value} gelas per hari.",
+  "@insightWaterLowDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightWeightUpTitle": "Berat cenderung naik",
+  "insightWeightUpDesc": "Berat naik {value} kg.",
+  "@insightWeightUpDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "insightWeightDownTitle": "Berat cenderung turun",
+  "insightWeightDownDesc": "Berat turun {value} kg.",
+  "@insightWeightDownDesc": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "weightLogAddTitle": "Tambah berat",
+  "weightLogEditTitle": "Ubah berat",
+  "weightLogInputLabel": "Berat badan",
+  "weightLogInvalidRange": "Berat harus antara {min}-{max} kg",
+  "@weightLogInvalidRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "weightLogNotesLabel": "Catatan (opsional)",
+  "weightLogDateLabel": "Tanggal: {date}",
+  "@weightLogDateLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "weightLogPickDate": "Pilih tanggal",
+  "unitGlass": "gelas",
+  "premiumTitle": "Premium",
+  "premiumHeroTitle": "Upgrade pengalaman nutrisimu",
+  "premiumHeroSubtitle": "Analitik lebih dalam, AI lebih pintar, dan meal plan.",
+  "premiumTrialBadge": "Gratis 7 hari",
+  "premiumActiveLabel": "Premium aktif",
+  "premiumSectionBenefits": "Benefit",
+  "premiumBenefitAnalyticsTitle": "Analytics Pro",
+  "premiumBenefitAnalyticsDesc": "Trend 30/90 hari, insight lebih dalam.",
+  "premiumBenefitAiTitle": "AI Pro",
+  "premiumBenefitAiDesc": "Estimasi multi-item dengan porsi lebih akurat.",
+  "premiumBenefitPhotoTitle": "Foto Estimasi",
+  "premiumBenefitPhotoDesc": "Estimasi kalori dari foto makanan.",
+  "premiumBenefitMealPlanTitle": "Meal Planning",
+  "premiumBenefitMealPlanDesc": "Rencana makan mingguan sesuai target.",
+  "premiumBenefitReminderTitle": "Smart Reminder",
+  "premiumBenefitReminderDesc": "Pengingat fleksibel untuk air, makan, dan timbang.",
+  "premiumBenefitProgressTitle": "Progress Tools",
+  "premiumBenefitProgressDesc": "Grafik BMI dan berat lebih detail.",
+  "premiumSectionPricing": "Harga",
+  "premiumPlanMonthly": "Bulanan",
+  "premiumPlanYearly": "Tahunan",
+  "premiumPriceMonthly": "Rp 25.000",
+  "premiumPriceYearly": "Rp 210.000",
+  "premiumPriceYearlyOriginal": "Rp 300.000",
+  "premiumYearlySavings": "Hemat 30%",
+  "premiumCtaStart": "Mulai Premium",
+  "premiumManage": "Kelola langganan",
+  "premiumCancelAnytime": "Bisa dibatalkan kapan saja.",
+  "premiumSectionFaq": "FAQ",
+  "premiumFaqCancelTitle": "Bisa dibatalkan kapan saja?",
+  "premiumFaqCancelDesc": "Bisa. Batalkan lewat akun store dan akses tetap aktif sampai periodenya berakhir.",
+  "premiumFaqFreeTitle": "Paket gratis masih ada?",
+  "premiumFaqFreeDesc": "Ya. Fitur dasar tetap bisa dipakai gratis.",
+  "premiumFaqDiffTitle": "Apa bedanya Premium?",
+  "premiumFaqDiffDesc": "Premium membuka analytics, AI, dan planning yang lebih lengkap.",
+  "premiumNotAvailable": "Checkout Premium belum tersedia.",
+  "premiumRestore": "Pulihkan pembelian",
+  "premiumPurchaseSuccess": "Premium aktif. Selamat!",
+  "premiumRestoreSuccess": "Pembelian berhasil dipulihkan.",
+  "premiumPurchaseCancelled": "Pembelian dibatalkan."
+}
