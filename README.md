@@ -1,12 +1,15 @@
-# Kelompok 1
-Sita Novitasari 085023006
-Sabran Jamila 085023011
-Nehemiah Stephen 085023019
-Reynaldi Bayu Aji 085023012
-
 # PlateMate
 
 Aplikasi mobile Flutter untuk tracking nutrisi harian, log makanan, air, dan profil kesehatan, dengan dukungan AI untuk estimasi nutrisi.
+
+## Tim (Kelompok 1)
+| Nama | NPM |
+| --- | --- |
+| Sita Novitasari | 085023006 |
+| Sabran Jamila | 085023011 |
+| Nehemiah Stephen | 085023019 |
+| Reynaldi Bayu Aji | 085023012 |
+
 
 ## Ringkas Arsitektur
 - Flutter + Dart, Riverpod sebagai state management.
@@ -119,4 +122,4 @@ lib/
 - `ErrorHandler` di `lib/utils/error_handler.dart` untuk normalisasi error.
 - `NetworkUtils` di `lib/utils/network_utils.dart` untuk cek koneksi dan DNS lookup.
 
-**Built with ❤️ By Sita, Sabran, Nehe & Bayu using Flutter**
+Built with care by Sita, Sabran, Nehe, dan Bayu using Flutter.
